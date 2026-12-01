@@ -65,50 +65,50 @@ Sunday                   422 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Java                     7 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   33.83 % 
-TypeScript               6 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   25.97 % 
-Markdown                 3 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
-JSON                     1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-YAML                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
+Java                     6 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   34.94 % 
+TypeScript               5 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   29.43 % 
+Markdown                 3 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.12 % 
+YAML                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+Jinja2                   40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
 
 🔥 Editors: 
-Copilot CLI              8 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   35.51 % 
-IntelliJ IDEA            7 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   32.20 % 
-VS Code                  6 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   29.94 % 
-Copilot                  32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+VS Code                  6 hrs 33 mins       █████████░░░░░░░░░░░░░░░░   34.02 % 
+IntelliJ IDEA            6 hrs 11 mins       ████████░░░░░░░░░░░░░░░░░   32.11 % 
+Copilot CLI              6 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   31.67 % 
+Copilot                  25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
 
 🐱‍💻 Projects: 
-eclv-fed-contract        12 hrs 4 mins       █████████████░░░░░░░░░░░░   51.77 % 
-algaworks                3 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-eclv-srv-contract-integra3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-curso-reactjs19-e-nextjs11 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-eclv-srv-contract-orchest1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+eclv-fed-contract        9 hrs 34 mins       ████████████░░░░░░░░░░░░░   49.74 % 
+eclv-srv-contract-integra3 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+algaworks                2 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
+curso-reactjs19-e-nextjs11 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
+eclv-srv-contract-orchest1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
 
 💻 Operating System: 
-Windows                  23 hrs 18 mins      █████████████████████████   100.00 % 
+Windows                  19 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 23 mins (44.62%)
+⏱ AI Coding Time: 7 hrs 33 mins (39.19%)
 
-✍️ 996 lines written by AI, 1,521 lines written by hand (39.57% AI-written)
+✍️ 778 lines written by AI, 1,193 lines written by hand (39.47% AI-written)
 
-🔤 3,000,608 Input Tokens, 533,559 Output Tokens
+🔤 2,204,273 Input Tokens, 518,030 Output Tokens
 
-💵 $31.09 Estimated AI Cost This Week
+💵 $29.99 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 119 AI Prompts
+🧠 32 AI Sessions, 88 AI Prompts
 
-GPT                      1,350 lines         ██████████████████████░░░   86.10 % 
-Code                     218 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
+GPT                      1,250 lines         ███████████████████████░░   92.66 % 
+Code                     99 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 39.57% of written lines came from AI
-📄 Detailed Prompter — average 712 characters per prompt
+⚖️ Balanced with AI — 39.47% of written lines came from AI
+📄 Detailed Prompter — average 784 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 60.74% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 58.88% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -124,7 +124,7 @@ C#                       2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 05:27:20 UTC
+ Last Updated on 01/12/2026 13:22:50 UTC
 <!--END_SECTION:waka-->
 
 ### Let's connect? 🤝
