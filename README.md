@@ -65,51 +65,51 @@ Sunday                   422 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Java                     9 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   37.66 % 
-TypeScript               7 hrs 19 mins       ████████░░░░░░░░░░░░░░░░░   30.52 % 
-YAML                     2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
-Markdown                 1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-Jinja2                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Java                     9 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   40.37 % 
+TypeScript               6 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   29.20 % 
+YAML                     2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
+Jinja2                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
 
 🔥 Editors: 
-Copilot CLI              9 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   41.39 % 
-IntelliJ IDEA            7 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   30.06 % 
-VS Code                  6 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░   27.71 % 
-Copilot                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Copilot CLI              9 hrs 44 mins       ███████████░░░░░░░░░░░░░░   43.46 % 
+IntelliJ IDEA            7 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
+VS Code                  5 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
+Copilot                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 
 🐱‍💻 Projects: 
-eclv-fed-contract        11 hrs 49 mins      ████████████░░░░░░░░░░░░░   49.24 % 
-eclv-srv-contract-orchest3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-eclv-srv-contract-integra2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
-eclv-srv-document-generat2 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-eclv-bff-contract        1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
+eclv-fed-contract        11 hrs 49 mins      █████████████░░░░░░░░░░░░   52.79 % 
+eclv-srv-contract-orchest3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+eclv-srv-contract-integra2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
+eclv-srv-document-generat2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+eclv-bff-contract        1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
 
 💻 Operating System: 
-Windows                  24 hrs              █████████████████████████   100.00 % 
+Windows                  22 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 10 mins (59.02%)
+⏱ AI Coding Time: 13 hrs 55 mins (62.16%)
 
-✍️ 296 lines written by AI, 274 lines written by hand (51.93% AI-written)
+✍️ 156 lines written by AI, 137 lines written by hand (53.24% AI-written)
 
-🔤 3,214,469 Input Tokens, 123,218 Output Tokens
+🔤 3,074,255 Input Tokens, 104,417 Output Tokens
 
-💵 $6.24 Estimated AI Cost This Week
+💵 $5.70 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 110 AI Prompts
+🧠 34 AI Sessions, 106 AI Prompts
 
-GPT                      177 lines           ███████████░░░░░░░░░░░░░░   45.38 % 
-Sonnet                   116 lines           ███████░░░░░░░░░░░░░░░░░░   29.74 % 
-Code                     97 lines            ██████░░░░░░░░░░░░░░░░░░░   24.87 % 
+GPT                      177 lines           ███████████████░░░░░░░░░░   60.41 % 
+Sonnet                   116 lines           ██████████░░░░░░░░░░░░░░░   39.59 % 
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 51.93% of written lines came from AI
-📝 Concise Prompter — average 449 characters per prompt
+⚖️ Balanced with AI — 53.24% of written lines came from AI
+📝 Concise Prompter — average 453 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 57.0% of changed lines were hand-edited
+🚀 High AI Trust — 39.17% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -125,7 +125,7 @@ C#                       2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 05:04:21 UTC
+ Last Updated on 07/12/2026 05:30:14 UTC
 <!--END_SECTION:waka-->
 
 ### Let's connect? 🤝
