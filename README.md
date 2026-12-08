@@ -65,51 +65,51 @@ Sunday                   422 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Java                     9 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   40.37 % 
-TypeScript               6 hrs 32 mins       ███████░░░░░░░░░░░░░░░░░░   29.20 % 
-YAML                     2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Jinja2                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
-Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
+Java                     9 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   38.90 % 
+TypeScript               7 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   29.15 % 
+YAML                     2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+HTML                     1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
+Jinja2                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Copilot CLI              9 hrs 44 mins       ███████████░░░░░░░░░░░░░░   43.46 % 
-IntelliJ IDEA            7 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
-VS Code                  5 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.42 % 
-Copilot                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Copilot CLI              10 hrs 49 mins      ███████████░░░░░░░░░░░░░░   44.73 % 
+IntelliJ IDEA            7 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   31.90 % 
+VS Code                  5 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
+Copilot                  34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
 
 🐱‍💻 Projects: 
-eclv-fed-contract        11 hrs 49 mins      █████████████░░░░░░░░░░░░   52.79 % 
-eclv-srv-contract-orchest3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-eclv-srv-contract-integra2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-eclv-srv-document-generat2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-eclv-bff-contract        1 hr 32 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+eclv-fed-contract        13 hrs 8 mins       ██████████████░░░░░░░░░░░   54.24 % 
+eclv-srv-contract-orchest3 hrs 36 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+eclv-srv-contract-integra3 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
+eclv-srv-document-generat2 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+eclv-bff-contract        1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
 
 💻 Operating System: 
-Windows                  22 hrs 23 mins      █████████████████████████   100.00 % 
+Windows                  24 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 55 mins (62.16%)
+⏱ AI Coding Time: 15 hrs 54 mins (65.69%)
 
-✍️ 156 lines written by AI, 137 lines written by hand (53.24% AI-written)
+✍️ 189 lines written by AI, 154 lines written by hand (55.1% AI-written)
 
-🔤 3,074,255 Input Tokens, 104,417 Output Tokens
+🔤 3,651,946 Input Tokens, 188,058 Output Tokens
 
-💵 $5.70 Estimated AI Cost This Week
+💵 $6.28 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 106 AI Prompts
+🧠 40 AI Sessions, 117 AI Prompts
 
-GPT                      177 lines           ███████████████░░░░░░░░░░   60.41 % 
-Sonnet                   116 lines           ██████████░░░░░░░░░░░░░░░   39.59 % 
+GPT                      451 lines           ████████████████████░░░░░   79.54 % 
+Sonnet                   116 lines           █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 53.24% of written lines came from AI
-📝 Concise Prompter — average 453 characters per prompt
+⚖️ Balanced with AI — 55.1% of written lines came from AI
+📄 Detailed Prompter — average 587 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 39.17% of changed lines were hand-edited
+🚀 High AI Trust — 27.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -125,7 +125,7 @@ C#                       2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 05:30:14 UTC
+ Last Updated on 08/12/2026 09:14:28 UTC
 <!--END_SECTION:waka-->
 
 ### Let's connect? 🤝
