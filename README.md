@@ -22,9 +22,9 @@ My name is Marcio Navarro. I work as a Desenvolvedor Fullstack at Freelancer.
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-468%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-472%20hrs%203%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-131%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-134%20hrs%2018%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -65,50 +65,50 @@ Sunday                   430 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Java                     9 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   26.88 % 
-TypeScript               8 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   25.12 % 
-YAML                     4 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-HTML                     2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Markdown                 2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+Java                     10 hrs 1 min        ████████░░░░░░░░░░░░░░░░░   31.84 % 
+TypeScript               7 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
+YAML                     3 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Markdown                 2 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
+HTML                     2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
 
 🔥 Editors: 
-Copilot CLI              20 hrs 23 mins      ███████████████░░░░░░░░░░   58.91 % 
-IntelliJ IDEA            7 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   21.99 % 
-VS Code                  6 hrs 8 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
-Copilot                  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Copilot CLI              18 hrs 44 mins      ███████████████░░░░░░░░░░   59.52 % 
+IntelliJ IDEA            7 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.32 % 
+VS Code                  4 hrs 55 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+Copilot                  28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
 
 🐱‍💻 Projects: 
-eclv-fed-contract        13 hrs 2 mins       █████████░░░░░░░░░░░░░░░░   37.69 % 
-eclv-bff-contract        8 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   25.76 % 
-eclv-srv-contract-orchest3 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-eclv-srv-contract-integra3 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-angular22                2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+eclv-fed-contract        10 hrs 34 mins      ████████░░░░░░░░░░░░░░░░░   33.62 % 
+eclv-bff-contract        6 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   21.52 % 
+eclv-srv-contract-integra4 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+eclv-srv-contract-orchest3 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+git                      2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
 
 💻 Operating System: 
-Windows                  34 hrs 36 mins      █████████████████████████   100.00 % 
+Windows                  31 hrs 28 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 hrs 50 mins (77.55%)
+⏱ AI Coding Time: 24 hrs 29 mins (77.83%)
 
-✍️ 4,413 lines written by AI, 617 lines written by hand (87.73% AI-written)
+✍️ 4,675 lines written by AI, 542 lines written by hand (89.61% AI-written)
 
-🔤 11,140,245 Input Tokens, 910,782 Output Tokens
+🔤 9,912,189 Input Tokens, 821,692 Output Tokens
 
-💵 $16.75 Estimated AI Cost This Week
+💵 $16.14 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 238 AI Prompts
+🧠 47 AI Sessions, 226 AI Prompts
 
-GPT                      5,623 lines         █████████████████████████   99.59 % 
-Sonnet                   23 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+GPT                      5,735 lines         █████████████████████████   99.60 % 
+Sonnet                   23 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.73% of written lines came from AI
-📄 Detailed Prompter — average 863 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 15.29% of changed lines were hand-edited
+🤖 AI-Driven — 89.61% of written lines came from AI
+📄 Detailed Prompter — average 939 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 14.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -124,7 +124,7 @@ C#                       2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 04:22:02 UTC
+ Last Updated on 25/12/2026 04:02:20 UTC
 <!--END_SECTION:waka-->
 
 ### Let's connect? 🤝
